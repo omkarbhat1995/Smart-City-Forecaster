@@ -35,16 +35,16 @@ special_event: Binary indicator mapped from federal and local holidays.
 * **Version Control & Best Practices**: Modular structure, path-anchored scripts (os.path), and robust .gitignore rules.
 ---
 
-[![Watch the Demo]("https://github.com/user-attachments/assets/95ff4983-74a6-4bcd-9905-3c30ca3f8c90")](https://youtu.be/g2hCSZM7QW8)
+[![Watch the Demo](https://github.com/user-attachments/assets/95ff4983-74a6-4bcd-9905-3c30ca3f8c90)](https://youtu.be/g2hCSZM7QW8)
 
 ---
 ## ⚙️ Installation & Usage
 
 1. **Clone the repository:**
-   ``` bash
-   git clone [https://github.com/omkarbhat1995/Smart-City-Forecaster.git](https://github.com/omkarbhat1995/Smart-City-Forecaster.git)
-   cd Smart-City-Forecaster
-    ```
+``` bash
+git clone [https://github.com/omkarbhat1995/Smart-City-Forecaster.git](https://github.com/omkarbhat1995/Smart-City-Forecaster.git)
+cd Smart-City-Forecaster
+```
 2. Create and activate a virtual environment:
 ```
 python -m venv venv

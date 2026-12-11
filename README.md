@@ -68,7 +68,7 @@ python src\train_model.py
 6. Launch the Dashboard
 Boots up the interactive local web server.
 ```
-streamlit run app.py
+streamlit run app\dashboard.py
 ```
 The dashboard will automatically open in your default web browser at http://localhost:8501.
 ---

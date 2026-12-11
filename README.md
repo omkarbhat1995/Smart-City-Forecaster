@@ -34,6 +34,12 @@ special_event: Binary indicator mapped from federal and local holidays.
 
 * **Version Control & Best Practices**: Modular structure, path-anchored scripts (os.path), and robust .gitignore rules.
 ---
+
+```
+[![Watch the Demo](path/to/thumbnail.png)](https://youtu.be/g2hCSZM7QW8)
+
+```
+---
 ## ⚙️ Installation & Usage
 
 1. **Clone the repository:**

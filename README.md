@@ -36,10 +36,10 @@ special_event: Binary indicator mapped from federal and local holidays.
 ---
 
 ```
-[![Watch the Demo](path/to/thumbnail.png)](https://youtu.be/g2hCSZM7QW8)
-
+[![Watch the Demo](<img width="1916" height="870" alt="image" src="https://github.com/user-attachments/assets/95ff4983-74a6-4bcd-9905-3c30ca3f8c90" />
+)](https://youtu.be/g2hCSZM7QW8)
 ```
----
+---Z
 ## ⚙️ Installation & Usage
 
 1. **Clone the repository:**
